@@ -24,7 +24,7 @@
 
 int task_3()
 {
-    setlocale(LC_ALL, "Russian");
+    setlocale(LC_ALL, "ru_RU.UTF-8");
     int a[100];
     int n, i;
     int last = -1;
