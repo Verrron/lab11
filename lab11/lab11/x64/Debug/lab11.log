@@ -1,0 +1,3 @@
+﻿  main.c
+E:\labs\lab11\Lab11_variant8\main.c(38,22): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  lab11.vcxproj -> E:\labs\lab11\lab11\x64\Debug\lab11.exe
